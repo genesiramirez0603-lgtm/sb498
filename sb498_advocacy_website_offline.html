@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SB 498 Advocacy Website</title>
+  <style>
+    :root{
+      --bg:#f8fafc;
+      --card:#ffffff;
+      --text:#0f172a;
+      --muted:#475569;
+      --line:#e2e8f0;
+      --accent:#0f4c81;
+      --accent2:#1d4ed8;
+      --dark:#0b1220;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.7;
+    }
+    .hero{
+      background: linear-gradient(135deg, #0f4c81 0%, #1e3a8a 55%, #0b1220 100%);
+      color:#fff;
+      padding:72px 20px 56px;
+    }
+    .wrap{max-width:1100px;margin:0 auto}
+    .eyebrow{
+      text-transform:uppercase;
+      letter-spacing:.18em;
+      font-size:.8rem;
+      color:#cbd5e1;
+      margin-bottom:14px;
+      font-weight:700;
+    }
+    h1{
+      font-size:clamp(2.2rem, 5vw, 4rem);
+      line-height:1.1;
+      margin:0 0 14px;
+    }
+    .hero p{
+      max-width:800px;
+      margin:10px 0;
+      color:#e2e8f0;
+      font-size:1.08rem;
+    }
+    .buttons{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{
+      display:inline-block;
+      padding:12px 18px;
+      border-radius:16px;
+      text-decoration:none;
+      font-weight:700;
+      border:1px solid rgba(255,255,255,.25);
+    }
+    .btn.primary{background:#fff;color:var(--text);border-color:#fff}
+    .btn.secondary{color:#fff}
+    nav{
+      position:sticky; top:0; z-index:20;
+      background:rgba(255,255,255,.95);
+      border-bottom:1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+    nav .nav-inner{
+      max-width:1100px;
+      margin:0 auto;
+      padding:14px 20px;
+      display:flex;
+      gap:18px;
+      flex-wrap:wrap;
+    }
+    nav a{
+      color:#334155;
+      text-decoration:none;
+      font-weight:700;
+      font-size:.95rem;
+    }
+    section{padding:56px 20px}
+    .section-title{
+      color:var(--accent);
+      font-size:.95rem;
+      font-weight:700;
+      margin-bottom:6px;
+    }
+    h2{
+      font-size:clamp(1.8rem, 3vw, 2.7rem);
+      margin:0 0 22px;
+      line-height:1.15;
+    }
+    .grid-2{
+      display:grid;
+      grid-template-columns:1.2fr .8fr;
+      gap:24px;
+    }
+    .grid-equal{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:20px;
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:22px;
+      padding:24px;
+      box-shadow:0 2px 10px rgba(15,23,42,.04);
+    }
+    .card h3{
+      margin-top:0;
+      margin-bottom:10px;
+      font-size:1.2rem;
+    }
+    .muted{color:var(--muted)}
+    ul{padding-left:22px}
+    .alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .quote{
+      font-style:italic;
+      font-size:1.08rem;
+    }
+    .refs{
+      background:var(--dark);
+      color:#fff;
+    }
+    .refs .section-title{color:#93c5fd}
+    .ref{
+      display:block;
+      text-decoration:none;
+      color:#fff;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:18px;
+      padding:18px 20px;
+      margin-bottom:14px;
+    }
+    .ref small{display:block;color:#cbd5e1;margin-top:6px;word-break:break-all}
+    footer{
+      padding:22px 20px 42px;
+      background:var(--dark);
+      color:#cbd5e1;
+      text-align:center;
+      font-size:.92rem;
+    }
+    @media (max-width: 860px){
+      .grid-2,.grid-equal{grid-template-columns:1fr}
+      nav .nav-inner{gap:12px}
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">SW 6062 Advocacy Project</div>
+      <h1>Advocating for SB 498</h1>
+      <p>Free hygiene products for indigent youth in county juvenile facilities.</p>
+      <p>SB 498 focuses on dignity, public health, and fairness by helping ensure that basic hygiene products are treated as necessities rather than privileges.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#legislation">Explore the Bill</a>
+        <a class="btn secondary" href="#references">View References</a>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="#legislation">Legislation</a>
+      <a href="#stakeholders">Target Audience</a>
+      <a href="#community-support">Generating Community Support</a>
+      <a href="#media">Communicating with the Media</a>
+      <a href="#lobbying">Lobbying Legislators</a>
+      <a href="#references">References</a>
+    </div>
+  </nav>
+
+  <section id="legislation">
+    <div class="wrap grid-2">
+      <div>
+        <div class="section-title">Legislation</div>
+        <h2>What is SB 498?</h2>
+        <p class="muted">SB 498 is a California bill introduced by Senator Josh Becker on February 19, 2025. The bill would require county juvenile facilities to provide indigent wards or detainees with basic hygiene products free of charge.</p>
+        <p class="muted">The bill defines an indigent ward or detainee as someone with $25 or less in their trust account during the previous seven days. It also says hygiene products cannot be withheld as punishment, used as a reward, or allowed to create debt for indigent youth.</p>
+        <p class="muted">SB 498 includes products such as soap, toothpaste, toothbrushes, deodorant, lotion, disinfectant wipes, single-bladed razors, and menstrual products. This makes the bill not only a public health issue, but also a dignity and equity issue.</p>
+      </div>
+      <div>
+        <div class="card">
+          <h3>Why this bill matters</h3>
+          <p class="muted">Access to hygiene products should never depend on poverty. SB 498 pushes for a more humane and consistent standard in juvenile facilities by treating hygiene as a basic human need.</p>
+        </div>
+        <div class="card" style="margin-top:18px;">
+          <h3>Key facts</h3>
+          <ul class="muted">
+            <li>Introduced on February 19, 2025</li>
+            <li>Author: Senator Josh Becker</li>
+            <li>Applies to indigent youth in county juvenile facilities</li>
+            <li>Includes menstrual products in the definition of hygiene products</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stakeholders" class="alt">
+    <div class="wrap">
+      <div class="section-title">Target Audience</div>
+      <h2>Key Stakeholders in SB 498</h2>
+      <div class="grid-equal">
+        <div class="card">
+          <h3>Legislators</h3>
+          <p class="muted">Legislators are a key stakeholder because they have the power to support, amend, and pass SB 498. Their decisions directly shape whether indigent youth in county juvenile facilities are guaranteed free access to basic hygiene products. This stakeholder group is central to advocacy because lawmakers decide if the bill moves forward and how strong its protections will be.</p>
+        </div>
+        <div class="card">
+          <h3>Indigent Youth in Juvenile Facilities</h3>
+          <p class="muted">Indigent youth are one of the most directly affected stakeholder groups because SB 498 is designed to protect their health, dignity, and daily well-being. The bill recognizes that young people should not go without soap, toothpaste, deodorant, menstrual products, or other essentials simply because they do not have enough money in their trust accounts.</p>
+        </div>
+        <div class="card">
+          <h3>County Juvenile Facilities and Staff</h3>
+          <p class="muted">County juvenile facilities and staff are important stakeholders because they would be responsible for implementing the bill. Their role includes making sure qualifying youth can request and receive hygiene products free of charge and ensuring those products are not withheld as punishment, used as rewards, or turned into debt.</p>
+        </div>
+        <div class="card">
+          <h3>Community Advocates and Support Organizations</h3>
+          <p class="muted">Social workers, youth advocates, public health supporters, and justice-focused organizations are also important stakeholders because they help educate the public, build support, and encourage lawmakers to act. Their voices help frame SB 498 as a public health, dignity, and social justice issue.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community-support">
+    <div class="wrap grid-2">
+      <div class="card">
+        <div class="section-title">Generating Community Support</div>
+        <h2>Building support for SB 498</h2>
+        <p class="muted">Community support matters because SB 498 is about dignity, health, and fairness. Supporters can help others understand that hygiene products are basic necessities, not special privileges.</p>
+        <ul class="muted">
+          <li>Share facts about why basic hygiene is connected to health, dignity, and humane treatment.</li>
+          <li>Ask classmates, friends, community members, and organizations to sign petitions or support statements.</li>
+          <li>Post flyers, educational graphics, and short videos that explain the purpose of SB 498.</li>
+          <li>Partner with youth justice, social work, and community health organizations.</li>
+          <li>Encourage people to contact lawmakers and ask them to support the bill.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Simple message</h3>
+        <p class="quote">“Supporting SB 498 means supporting the dignity, health, and humanity of youth in detention.”</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="media" class="alt">
+    <div class="wrap grid-equal">
+      <div class="card">
+        <div class="section-title">Communicating with the Media</div>
+        <h2>Raising awareness</h2>
+        <p class="muted">Media outreach helps explain that SB 498 is about basic hygiene, public health, and humane treatment. Strong communication should be clear, simple, and centered on dignity.</p>
+        <ul class="muted">
+          <li>Create short social media posts that explain what SB 498 does in simple language.</li>
+          <li>Use public health and dignity-centered messages instead of technical legal wording.</li>
+          <li>Share short stories or examples that show why hygiene products are a necessity, not a privilege.</li>
+          <li>Write a short press-style statement for supporters to share with others.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Sample media statement</h3>
+        <p class="muted">SB 498 helps ensure that indigent youth in detention have free access to basic hygiene products, including menstrual products, without punishment, shame, or debt.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="lobbying">
+    <div class="wrap grid-equal">
+      <div class="card">
+        <div class="section-title">Lobbying Legislators</div>
+        <h2>Advocating for policy change</h2>
+        <p class="muted">Lobbying legislators means directly asking elected officials to support SB 498. Advocacy should focus on why this bill protects vulnerable youth and creates more humane conditions in juvenile facilities.</p>
+        <ul class="muted">
+          <li>SB 498 protects indigent youth by guaranteeing access to basic hygiene products free of charge.</li>
+          <li>The bill treats hygiene as a basic need connected to health, dignity, and fairness.</li>
+          <li>It helps create more consistent standards across county juvenile facilities.</li>
+          <li>It prevents hygiene products from being used as punishment, reward, or a source of debt.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Sample ask</h3>
+        <p class="muted">Vote yes on SB 498 and support a policy that guarantees free access to hygiene products for indigent youth in county juvenile facilities.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="references" class="refs">
+    <div class="wrap">
+      <div class="section-title">References</div>
+      <h2>Sources used for this site</h2>
+      <a class="ref" href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB498" target="_blank" rel="noreferrer">
+        California Legislature — SB 498 Bill Text
+        <small>https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB498</small>
+      </a>
+      <a class="ref" href="https://sd13.senate.ca.gov/news/press-release/march-4-2025/senator-josh-becker-fights-to-end-hygiene-injustice-in-county-jails" target="_blank" rel="noreferrer">
+        Senator Josh Becker Press Release on SB 498
+        <small>https://sd13.senate.ca.gov/news/press-release/march-4-2025/senator-josh-becker-fights-to-end-hygiene-injustice-in-county-jails</small>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    SB 498 Advocacy Website • Offline HTML version
+  </footer>
+</body>
+</html>
